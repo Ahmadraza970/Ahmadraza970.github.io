@@ -1,8 +1,8 @@
 # Ahmadraza970.github.io
 
-GitHub Pages repository for **Ahmad Raza** — Ahmad Digital Studio.
+GitHub Pages repository for **Ahmad Raza** — Freelancer, Ahmad Digital Studio.
 
-The live portfolio now runs on Vercel at **[ahmadrazaa.me](https://ahmadrazaa.me)**; this repository holds the GitHub Pages setup (including the custom-domain CNAME) kept as a fallback host.
+The live portfolio runs on Vercel at **[ahmadrazaa.me](https://ahmadrazaa.me)**. This repository's GitHub Pages site (`index.html`) simply redirects visitors to that live portfolio; no custom domain is configured here.
 
 ## Links
 
