@@ -1,6 +1,6 @@
 # Ahmadraza970.github.io
 
-GitHub Pages repository for **Ahmad Raza** — Freelancer, Ahmad Digital Studio.
+GitHub Pages repository for **Ahmad Raza** — Freelancer at Creatyve Digital — Website & SEO.
 
 The live portfolio runs on Vercel at **[ahmadrazaa.me](https://ahmadrazaa.me)**. This repository's GitHub Pages site (`index.html`) simply redirects visitors to that live portfolio; no custom domain is configured here.
 
@@ -13,4 +13,4 @@ The live portfolio runs on Vercel at **[ahmadrazaa.me](https://ahmadrazaa.me)**.
 
 ---
 
-<p align="center">Made by <strong>Ahmad Raza</strong> — Ahmad Digital Studio · <a href="https://ahmadrazaa.me">ahmadrazaa.me</a></p>
+<p align="center">Made by <strong>Ahmad Raza</strong> — Creatyve Digital — Website & SEO · <a href="https://ahmadrazaa.me">ahmadrazaa.me</a></p>
